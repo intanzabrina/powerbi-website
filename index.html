@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palm Oil Analytics - Power BI Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="nav-logo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 3v18h18"/>
+                        <path d="M18 17V9"/>
+                        <path d="M13 17V5"/>
+                        <path d="M8 17v-3"/>
+                    </svg>
+                </div>
+                <span class="nav-title">Palm Oil Analytics</span>
+            </div>
+            <div class="nav-links">
+                <button class="nav-btn active" data-page="home">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                    </svg>
+                    <span>Home</span>
+                </button>
+                <button class="nav-btn" data-page="dashboard">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 3v18h18"/>
+                        <path d="M18 17V9"/>
+                        <path d="M13 17V5"/>
+                        <path d="M8 17v-3"/>
+                    </svg>
+                    <span>Dashboard</span>
+                </button>
+                <button class="nav-btn" data-page="input">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="5" x2="12" y2="19"/>
+                        <line x1="5" y1="12" x2="19" y2="12"/>
+                    </svg>
+                    <span>Input</span>
+                </button>
+                <button class="nav-btn" data-page="feed">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                        <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                    </svg>
+                    <span>Live Feed</span>
+                </button>
+                <button class="nav-btn" data-page="analytics">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <path d="M14 2v6h6"/>
+                        <path d="M16 13H8"/>
+                        <path d="M16 17H8"/>
+                        <path d="M10 9H8"/>
+                    </svg>
+                    <span>Analitik</span>
+                </button>
+                <button class="nav-btn" data-page="team">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                    <span>Team</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div id="pages-container">
+        <div id="home-page" class="page active">
+            <div class="home-container">
+                <div class="home-icon">
+                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 3v18h18"/>
+                        <path d="M18 17V9"/>
+                        <path d="M13 17V5"/>
+                        <path d="M8 17v-3"/>
+                    </svg>
+                </div>
+                <h1 class="home-title">🌴 Sistem Analitik Kelapa Sawit</h1>
+                <p class="home-desc">Platform analisis data produksi TBS (Tandan Buah Segar), OER (Oil Extraction Rate), dan FFA (Free Fatty Acid) untuk optimasi industri kelapa sawit Indonesia</p>
+                <div class="home-buttons">
+                    <button class="btn-primary" data-page="dashboard">Lihat Dashboard</button>
+                    <button class="btn-secondary" data-page="analytics">Baca Analitik</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="dashboard-page" class="page">
+            <div class="dashboard-container">
+                <div class="dashboard-card">
+                    <h2 class="dashboard-title">📊 Power BI Dashboard</h2>
+                    <div class="iframe-container">
+                        <iframe title="Power BI Dashboard" width="100%" height="600" src="https://app.powerbi.com/reportEmbed?reportId=5f7737a0-10be-47d2-a25c-fcd62148a8c3&autoAuth=true&ctid=fedd5298-8e66-45f1-b321-fd38ad0ff722" frameborder="0" allowFullScreen="true"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="input-page" class="page">
+            <div class="input-container">
+                <div class="input-card">
+                    <h2 class="input-title">📝 Input Data Produksi</h2>
+                    <div class="form-container">
+                        <div class="form-group">
+                            <label>Tanggal</label>
+                            <input type="date" id="tanggal" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Total TBS (ton)</label>
+                            <input type="number" id="totalTBS" class="form-input" step="0.01" placeholder="Contoh: 150.50" required>
+                        </div>
+                        <div class="form-group">
+                            <label>OER (%)</label>
+                            <input type="number" id="oer" class="form-input" step="0.01" placeholder="Contoh: 22.5" required>
+                        </div>
+                        <div class="form-group">
+                            <label>FFA (%)</label>
+                            <input type="number" id="ffa" class="form-input" step="0.01" placeholder="Contoh: 3.2" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Provinsi</label>
+                            <select id="provinsi" class="form-input" required>
+                                <option value="">Pilih Provinsi</option>
+                                <option value="Aceh">Aceh</option>
+                                <option value="Bengkulu">Bengkulu</option>
+                                <option value="Jambi">Jambi</option>
+                                <option value="Kalimantan Barat">Kalimantan Barat</option>
+                                <option value="Kalimantan Selatan">Kalimantan Selatan</option>
+                                <option value="Kalimantan Tengah">Kalimantan Tengah</option>
+                                <option value="Lampung">Lampung</option>
+                                <option value="Riau">Riau</option>
+                                <option value="Sumatera Selatan">Sumatera Selatan</option>
+                                <option value="Sumatera Utara">Sumatera Utara</option>
+                            </select>
+                        </div>
+                        <div class="form-buttons">
+                            <button class="btn-primary" id="saveBtn">Simpan Data</button>
+                            <button class="btn-secondary" data-page="feed">Lihat Live Feed</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="feed-page" class="page">
+            <div class="feed-container">
+                <h2 class="feed-title">📡 Live Data Feed</h2>
+                <div class="table-card">
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Tanggal</th>
+                                    <th>TBS (ton)</th>
+                                    <th>OER (%)</th>
+                                    <th>FFA (%)</th>
+                                    <th>Provinsi</th>
+                                    <th>Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="dataTableBody">
+                                <tr>
+                                    <td colspan="6" class="empty-state">Belum ada data. Silakan input data terlebih dahulu.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="chart-container" id="chartContainer" style="display: none;">
+                    <div class="chart-card-full">
+                        <h3 class="chart-title">📊 Weekly Cycle Pattern: TBS Volume vs OER Impact</h3>
+                        <canvas id="combinedChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="analytics-page" class="page">
+            <div class="analytics-container">
+                <h2 class="analytics-main-title">📚 Analitik & Interpretasi</h2>
+                <div class="info-cards-grid">
+                    <div class="info-card" onclick="showPopup('tbs')">
+                        <div class="info-icon">🌴</div>
+                        <h3>TBS</h3>
+                        <p>Tandan Buah Segar</p>
+                        <span class="info-badge">Klik untuk info</span>
+                    </div>
+                    <div class="info-card" onclick="showPopup('oer')">
+                        <div class="info-icon">📊</div>
+                        <h3>OER</h3>
+                        <p>Oil Extraction Rate</p>
+                        <span class="info-badge">Klik untuk info</span>
+                    </div>
+                    <div class="info-card" onclick="showPopup('ffa')">
+                        <div class="info-icon">🧪</div>
+                        <h3>FFA</h3>
+                        <p>Free Fatty Acid</p>
+                        <span class="info-badge">Klik untuk info</span>
+                    </div>
+                </div>
+                <div class="analytics-card green-accent">
+                    <h3 class="analytics-title">🌱 Faktor-Faktor Kunci yang Mempengaruhi OER</h3>
+                    <ul class="analytics-list-simple">
+                        <li>Kualitas buah dan waktu antrean TBS di pabrik</li>
+                        <li>Metode panen dan kondisi transportasi</li>
+                        <li>Efisiensi proses sterilisasi, threshing, dan pressing</li>
+                        <li>Waktu tunggu TBS (optimal &lt; 24 jam untuk menghindari peningkatan FFA)</li>
+                    </ul>
+                </div>
+                <div class="analytics-card pink-accent">
+                    <h3 class="analytics-title">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                        </svg>
+                        Pola Siklus Mingguan TBS dan Dampaknya terhadap OER
+                    </h3>
+                    <p class="analytics-text"><strong>Pola Kedatangan:</strong> Data menunjukkan TBS mengikuti siklus mingguan konsisten. Volume puncak terjadi Rabu-Jumat (450-520 ton/hari), menurun drastis di akhir pekan (180-250 ton/hari).</p>
+                    <p class="analytics-text"><strong>Dampak terhadap OER:</strong> Pada periode puncak, OER optimal (21.8-22.5%) karena continuous processing dalam golden window &lt;24 jam. Sebaliknya, fluktuasi ekstrem menyebabkan penurunan OER 0.8-1.2% akibat delayed processing dan start-stop operations.</p>
+                    <p class="analytics-text"><strong>Rekomendasi:</strong> Implementasi load balancing untuk meratakan volume TBS sepanjang minggu dan sistem monitoring real-time untuk prediksi fluktuasi, menjaga konsistensi OER di level optimal 22%+.</p>
+                </div>
+            </div>
+            <div id="infoPopup" class="popup-overlay" onclick="closePopup()">
+                <div class="popup-content" onclick="event.stopPropagation()">
+                    <button class="popup-close" onclick="closePopup()">×</button>
+                    <div id="popupBody"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="team-page" class="page">
+            <div class="team-container">
+                <h2 class="team-main-title">👥 Tim Pengembang</h2>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="assets/team/member1.jpg" alt="Tania Nazwa N.">
+                        </div>
+                        <div class="team-info">
+                            <h3 class="team-name">Tania Nazwa N.</h3>
+                            <p class="team-nim">F3401241052</p>
+                            <p class="team-role">Data Analyst & Visualization</p>
+                        </div>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="assets/team/member2.jpg" alt="Intan Zabrina">
+                        </div>
+                        <div class="team-info">
+                            <h3 class="team-name">Intan Zabrina</h3>
+                            <p class="team-nim">F3401241053</p>
+                            <p class="team-role">Data Analyst, Power BI & Web Developer</p>
+                        </div>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-image">
+                            <img src="assets/team/member3.jpg" alt="Khadijah Indah F.">
+                        </div>
+                        <div class="team-info">
+                            <h3 class="team-name">Khadijah Indah F.</h3>
+                            <p class="team-nim">F3401241085</p>
+                            <p class="team-role">Data Analyst & Visualization</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
